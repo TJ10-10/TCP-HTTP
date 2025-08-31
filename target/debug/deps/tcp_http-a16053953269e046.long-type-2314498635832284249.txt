@@ -1,0 +1,2 @@
+dyn futures::Future<Output = Response> + std::marker::Send
+Box<dyn futures::Future<Output = Response> + std::marker::Send>

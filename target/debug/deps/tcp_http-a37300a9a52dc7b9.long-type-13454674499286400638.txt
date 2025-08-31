@@ -1,0 +1,3 @@
+&dyn futures::Future<Output = ()> + std::marker::Send
+&dyn futures::Future<Output = ()> + std::marker::Send: DerefMut
+Pin<&dyn futures::Future<Output = ()> + std::marker::Send>
